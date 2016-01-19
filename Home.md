@@ -7,15 +7,15 @@ Epidemium est un programme de recherche scientifique Open Science, ouvert à tou
 Le challenge est ouvert du 5 novembre 2015 au 5 mai 2016
 
 Pour vous inscrire, rendez-vous sur epidemium.cc 
-* 1. Découvrez le programme
-* 1. Découvrez les projets 
-* 1. Découvrez la communauté 
-* 1. Inscrivez-vous et rejoignez un projet ou créer le votre
-* 1. Mobiliser les profils disponibles dans la communauté et constituer votre équipe
-* 1. Rendez-vous aux [Meetups](http://www.meetup.com/fr-FR/Epidemium/) et autres évènements du programme pour discuter, affiner vos hypothèses, rencontrer des experts et les membres de le communauté. 
-* 1. Suivez le programme sur le [carnet de bord ](http://wiki.epidemium.cc/wiki/Carnet_de_bord) sur le wiki
-* 1. Documenter votre projet 
-* 1. Passez devant le jury si votre projet est finaliste le 28 mai 2016 et pour les meilleurs projets, remportez un prix
+* Découvrez le programme
+* Découvrez les projets 
+* Découvrez la communauté 
+* Inscrivez-vous et rejoignez un projet ou créer le votre
+* Mobiliser les profils disponibles dans la communauté et constituer votre équipe
+* Rendez-vous aux [Meetups](http://www.meetup.com/fr-FR/Epidemium/) et autres évènements du programme pour discuter, affiner vos hypothèses, rencontrer des experts et les membres de le communauté. 
+* Suivez le programme sur le [carnet de bord ](http://wiki.epidemium.cc/wiki/Carnet_de_bord) sur le wiki
+* Documenter votre projet 
+* Passez devant le jury si votre projet est finaliste le 28 mai 2016 et pour les meilleurs projets, remportez un prix
 
 
 Les ressources du programme : 
